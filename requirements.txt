@@ -1,0 +1,13 @@
+opencv-python
+Pillow
+pyserial
+
+easyocr
+pandas
+openpyxl
+flask
+flask_cors
+pywebview
+numpy
+to
+torchvision
